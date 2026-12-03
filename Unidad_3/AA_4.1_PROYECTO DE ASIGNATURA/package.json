@@ -1,0 +1,23 @@
+{
+  "name": "aa-proyecto-asignatura",
+  "version": "1.0.0",
+  "description": "Proyecto de asignatura T4-T5",
+  "keywords": [
+    "AA",
+    "Proyecto",
+    "T4-T5"
+  ],
+  "license": "ISC",
+  "author": "Isaias Eliel Gasca Ku",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "three": "^0.187.0",
+    "vite": "^8.3.8"
+  }
+}
