@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182936">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <title>Taller de Robótica | Graficación</title>
+</head>
+<body>
+  <main id="escena" aria-label="Taller virtual de robótica"></main>
+
+  <header>
+    <div>
+      <p class="asignatura">GRAFICACIÓN · ISC</p>
+      <h1>Taller de Robótica</h1>
+    </div>
+
+    <nav aria-label="Modo de recorrido">
+      <button id="libre" type="button" aria-pressed="true">
+        Explorar
+      </button>
+      <button id="guiado" type="button" aria-pressed="false">
+        Recorrido guiado
+      </button>
+    </nav>
+  </header>
+
+  <p id="estado" role="status">Exploración libre</p>
+
+  <aside id="ficha" hidden aria-labelledby="titulo-ficha">
+    <button id="cerrar" type="button" aria-label="Cerrar ficha">×</button>
+    <h2 id="titulo-ficha"></h2>
+    <p id="texto-ficha"></p>
+    <div id="controles"></div>
+  </aside>
+
+  <footer>
+    <span><kbd>WASD</kbd> o flechas para caminar</span>
+    <span>Arrastra para mirar</span>
+    <span>Clic en una estación para controlarla</span>
+    <button id="institucional" type="button">Ficha del proyecto</button>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
